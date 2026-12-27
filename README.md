@@ -2,9 +2,9 @@
 
 用自己的衣服搭一套，记下哪天穿过，看看每件衣服平均穿一次花了多少钱。
 
-**[下载 Beauty 免费网页版 1.0.0（ZIP）](https://github.com/Luca-Lv/Beauty-Downloads/releases/download/v1.0.0/Beauty-Web-1.0.0.zip)**　·　[版本说明](https://github.com/Luca-Lv/Beauty-Downloads/releases/tag/v1.0.0)　·　[SHA-256 校验文件](https://github.com/Luca-Lv/Beauty-Downloads/releases/download/v1.0.0/Beauty-Web-1.0.0.zip.sha256)
+**[下载 Beauty 免费网页版 1.0.0（ZIP）](https://github.com/Luca-Lv/Beauty-Downloads/raw/27af23e16dc33dd42d2c1a0d8f864ea31dd6a7dd/Beauty-Web-1.0.0.zip)**　·　[版本说明](https://github.com/Luca-Lv/Beauty-Downloads/releases/tag/v1.0.0)　·　[SHA-256 校验文件](https://github.com/Luca-Lv/Beauty-Downloads/raw/27af23e16dc33dd42d2c1a0d8f864ea31dd6a7dd/Beauty-Web-1.0.0.zip.sha256)
 
-> 供个人免费下载、解压和使用。想推荐给朋友，请分享[官方下载页](https://github.com/Luca-Lv/Beauty-Downloads/releases/latest)。除法律允许或另有授权外，请勿转载压缩包、提取素材另用或改名发布。
+> 供个人免费下载、解压和使用。想推荐给朋友，请分享[官方下载页](https://github.com/Luca-Lv/Beauty-Downloads/#readme)。除法律允许或另有授权外，请勿转载压缩包、提取素材另用或改名发布。
 
 ## 第一次打开
 
@@ -12,7 +12,7 @@
 2. 用桌面浏览器的普通窗口打开文件夹里的 **`index.html`**。建议使用新版 Chrome。无需注册、安装或付款。
 3. 选一个主题，跟着四步教程创建衣橱。想先试试，可以用内置插图代替照片。以后在「设置 → 使用教程」里可以重看。
 
-GitHub 自动生成的 **Source code** 和绿色 **Code → Download ZIP** 只包含这份说明。请使用上方下载链接，或在 Releases 的 Assets 中选择 `Beauty-Web-1.0.0.zip`。
+GitHub 自动生成的 **Source code** 和绿色 **Code → Download ZIP** 只包含这份说明。请使用上方下载链接，或点击版本说明顶部的下载链接。
 
 ## 试着记下今天穿了什么
 
@@ -44,4 +44,4 @@ Beauty 免费网页版仅提供成品使用许可，未授予开源许可。你�
 
 `0223d133aa3ab5c1e7201aee1732f1717d6d234f08ea1b85089110e086f1dde2`
 
-在下载目录中，macOS 可运行 `shasum -a 256 Beauty-Web-1.0.0.zip`，Windows PowerShell 可运行 `Get-FileHash .\Beauty-Web-1.0.0.zip -Algorithm SHA256`。忽略字母大小写，核对全部 64 位。如不一致，请先停止打开文件，重新从官方发布页下载。
+在下载目录中，macOS 可运行 `shasum -a 256 Beauty-Web-1.0.0.zip`，Windows PowerShell 可运行 `Get-FileHash .\Beauty-Web-1.0.0.zip -Algorithm SHA256`。忽略字母大小写，核对全部 64 位。如不一致，请先停止打开文件，重新从官方下载页下载。
